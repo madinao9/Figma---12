@@ -1,0 +1,167 @@
+section {
+  background-color: white;
+  margin-top: -1100px;
+  border-radius: 80px;
+  margin-left: 400px;
+  padding: 150px;
+  width: 1000px;
+  font-family: "Nunito";
+  height: 1050px;
+  .search-box {
+    position: relative;
+    width: 600px;
+    border: 2px solid #1e3e27;
+    border-radius: 20px;
+    display: flex;
+    margin-top: -60px;
+    margin-left: -30px;
+    align-items: center;
+    padding: 15px 35px;
+  }
+
+  .search-box img {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+    opacity: 0.6;
+  }
+
+  .search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+  }
+
+  .search-box input::placeholder {
+    color: #999;
+  }
+  .images {
+    display: flex;
+    margin-left: 600px;
+    margin-top: -40px;
+    gap: 30px;
+    .img-2 {
+      border: 1px solid rgba(40, 90, 67, 1);
+      background-color: rgba(40, 90, 67, 1);
+      padding: 10px;
+      border-radius: 15px;
+      margin-top: -10px;
+    }
+  }
+  .her {
+    display: flex;
+    color: rgba(0, 0, 0, 0.4);
+    &img {
+      width: 100px;
+    }
+    & img {
+      margin-top: 20px;
+    }
+    .acc {
+      color: #1e3e27;
+    }
+
+    .line {
+      width: 30px;
+      height: 2px;
+      background-color: #5f789f;
+      border-radius: 2px;
+      margin-top: 30px;
+      margin-left: 10px;
+      margin-right: 10px;
+    }
+  }
+  .text {
+    padding-top: 45px;
+    margin-left: -22px;
+    color: rgba(0, 0, 0, 1);
+    font-size: 16px;
+    h3 {
+      padding-top: 20px;
+    }
+  }
+
+  // intuuup
+  .intup {
+    position: relative;
+    width: 450px;
+    border: 2px solid rgba(180, 224, 160, 0.4);
+    border-radius: 20px;
+    display: flex;
+    margin-left: -30px;
+    background-color: rgba(180, 224, 160, 0.4);
+    align-items: center;
+    padding: 15px 35px;
+    margin-top: 10px;
+  }
+  .intup img {
+    width: 18px;
+    height: 18px;
+    margin-left: 100px;
+  }
+  .intup input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: rgba(226, 230, 225, 0.4);
+  }
+  h3 {
+    margin-top: 20px;
+  }
+  //   intup-2
+  .intup-2 {
+    position: relative;
+    width: 450px;
+    border: 2px solid rgba(180, 224, 160, 0.4);
+    border-radius: 20px;
+    display: flex;
+    margin-left: -30px;
+    background-color: rgba(180, 224, 160, 0.4);
+    align-items: center;
+    padding: 15px 35px;
+    margin-top: 20px;
+  }
+  .intup-2 img {
+    width: 18px;
+    height: 18px;
+    margin-left: 100px;
+  }
+  .intup-2 input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: rgba(226, 230, 225, 0.4);
+  }
+  .btn {
+    hr {
+      width: 440px;
+    }
+  }
+  .btn button {
+    margin-top: -200px;
+    margin-left: 170px;
+    padding: 20px;
+    width: 150px;
+    border-radius: 10px;
+    margin-top: -200px;
+    background-color: rgba(40, 90, 67, 1);
+    color: white;
+    border: 1px solid rgba(40, 90, 67, 1);
+  }
+
+  .butn-1 {
+    margin-left: 90px;
+    padding-top: 40px;
+  }
+  .butn-2 {
+    margin-left: 90px;
+    padding-top: 40px;
+    h4 {
+      margin-left: 50px;
+    }
+  }
+  
+}

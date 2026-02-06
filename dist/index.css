@@ -1,0 +1,322 @@
+nav {
+  width: 100%;
+  height: 1220px;
+  background-color: rgb(40, 90, 67);
+}
+nav .bloc-1 {
+  color: white;
+  padding-top: 100px;
+  margin-left: 60px;
+}
+nav .bloc-1 h2 {
+  font-size: 45px;
+  font-family: "Nunito";
+}
+nav .bloc-1 img {
+  padding-top: 40px;
+}
+nav .bloc-1 a {
+  text-decoration: none;
+  color: wheat;
+  font-size: 20px;
+  padding-top: 30px;
+  margin-top: 30px;
+  font-family: "Nunito";
+}
+nav .bloc-1 a h4 {
+  margin-left: 50px;
+  margin-top: -27px;
+  font-family: "Nunito";
+}
+nav .ahref {
+  border: 1px solid white;
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+  width: 400px;
+  margin-left: 50px;
+  margin-top: 30px;
+  font-family: "Nunito";
+}
+nav .ahref a {
+  color: rgb(4, 45, 4);
+  text-decoration: none;
+  font-family: "Nunito";
+}
+nav .ahref a h4 {
+  margin-left: 50px;
+  font-family: "Nunito";
+  margin-top: -27px;
+}
+nav .image-1 {
+  margin-left: 70px;
+}
+nav .yolak {
+  margin-left: 287px;
+  margin-top: -140px;
+  font-family: "Nunito";
+}
+nav .yolak img {
+  width: 165px;
+  font-family: "Nunito";
+}
+
+header {
+  width: 450px;
+  height: 700px;
+  background-color: rgb(40, 90, 67);
+  border-radius: 50px;
+  margin-top: -800px;
+  margin-left: 1000px;
+}
+header .himg-1 {
+  padding-top: 20px;
+  margin-left: 40px;
+}
+header .h-img {
+  margin-top: -210px;
+  margin-left: 95px;
+}
+header h2 {
+  color: white;
+  margin-left: 60px;
+  padding-top: 40px;
+  font-family: "Nunito";
+}
+header .box-1 {
+  border: 2px solid rgb(180, 224, 160);
+  border-radius: 20px;
+  padding: 10px;
+  width: 20px;
+}
+header .box-2 {
+  border: 2px solid rgb(180, 224, 160);
+  border-radius: 20px;
+  padding: 10px;
+  width: 20px;
+  background-color: rgb(180, 224, 160);
+}
+header .box-3 {
+  border: 2px solid rgb(180, 224, 160);
+  border-radius: 20px;
+  padding: 10px;
+  width: 20px;
+}
+header .boxx {
+  display: flex;
+  margin-left: 200px;
+  gap: 10px;
+}
+header .hed-bloc {
+  display: flex;
+  padding-top: 30px;
+  color: white;
+  gap: 30px;
+  font-size: 20px;
+  margin-left: 10px;
+}
+header .hed-bloc h2 {
+  color: rgb(180, 224, 160);
+  margin-top: -50px;
+  font-family: "Nunito";
+}
+header .hed-bloc p {
+  border: 1px solid rgb(196, 224, 183);
+  background-color: rgb(196, 224, 183);
+  width: 30px;
+  margin-left: 10px;
+  height: 40px;
+  top: -50px;
+  border-radius: 7px;
+  font-size: 40px;
+  color: rgb(40, 90, 67);
+}
+header .hed-bloc h4 {
+  margin-left: 20px;
+  font-size: 20px;
+}
+header .hed-bloc .php {
+  margin-left: 20px;
+  display: flex;
+}
+header .hed-bloc-2 {
+  font-family: "Nunito";
+}
+header .hed-bloc-2 h3 {
+  color: white;
+  margin-left: 70px;
+}
+header .hed-bloc-2 button {
+  padding: 15px;
+  width: 120px;
+  border-radius: 10px;
+  border: 2px solid rgb(180, 224, 160);
+  background-color: rgb(49, 101, 76);
+  margin-left: 30px;
+  margin-top: 20px;
+}
+
+section {
+  background-color: white;
+  margin-top: -1100px;
+  border-radius: 80px;
+  margin-left: 400px;
+  padding: 150px;
+  width: 1000px;
+  font-family: "Nunito";
+  height: 1050px;
+}
+section .search-box {
+  position: relative;
+  width: 600px;
+  border: 2px solid #1e3e27;
+  border-radius: 20px;
+  display: flex;
+  margin-top: -60px;
+  margin-left: -30px;
+  align-items: center;
+  padding: 15px 35px;
+}
+section .search-box img {
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  opacity: 0.6;
+}
+section .search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+section .search-box input::placeholder {
+  color: #999;
+}
+section .images {
+  display: flex;
+  margin-left: 600px;
+  margin-top: -40px;
+  gap: 30px;
+}
+section .images .img-2 {
+  border: 1px solid rgb(40, 90, 67);
+  background-color: rgb(40, 90, 67);
+  padding: 10px;
+  border-radius: 15px;
+  margin-top: -10px;
+}
+section .her {
+  display: flex;
+  color: rgba(0, 0, 0, 0.4);
+}
+section .herimg {
+  width: 100px;
+}
+section .her img {
+  margin-top: 20px;
+}
+section .her .acc {
+  color: #1e3e27;
+}
+section .her .line {
+  width: 30px;
+  height: 2px;
+  background-color: #5f789f;
+  border-radius: 2px;
+  margin-top: 30px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+section .text {
+  padding-top: 45px;
+  margin-left: -22px;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+}
+section .text h3 {
+  padding-top: 20px;
+}
+section .intup {
+  position: relative;
+  width: 450px;
+  border: 2px solid rgba(180, 224, 160, 0.4);
+  border-radius: 20px;
+  display: flex;
+  margin-left: -30px;
+  background-color: rgba(180, 224, 160, 0.4);
+  align-items: center;
+  padding: 15px 35px;
+  margin-top: 10px;
+}
+section .intup img {
+  width: 18px;
+  height: 18px;
+  margin-left: 100px;
+}
+section .intup input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background-color: rgba(226, 230, 225, 0.4);
+}
+section h3 {
+  margin-top: 20px;
+}
+section .intup-2 {
+  position: relative;
+  width: 450px;
+  border: 2px solid rgba(180, 224, 160, 0.4);
+  border-radius: 20px;
+  display: flex;
+  margin-left: -30px;
+  background-color: rgba(180, 224, 160, 0.4);
+  align-items: center;
+  padding: 15px 35px;
+  margin-top: 20px;
+}
+section .intup-2 img {
+  width: 18px;
+  height: 18px;
+  margin-left: 100px;
+}
+section .intup-2 input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background-color: rgba(226, 230, 225, 0.4);
+}
+section .btn hr {
+  width: 440px;
+}
+section .btn button {
+  margin-top: -200px;
+  margin-left: 170px;
+  padding: 20px;
+  width: 150px;
+  border-radius: 10px;
+  margin-top: -200px;
+  background-color: rgb(40, 90, 67);
+  color: white;
+  border: 1px solid rgb(40, 90, 67);
+}
+section .butn-1 {
+  margin-left: 90px;
+  padding-top: 40px;
+}
+section .butn-2 {
+  margin-left: 90px;
+  padding-top: 40px;
+}
+section .butn-2 h4 {
+  margin-left: 50px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*# sourceMappingURL=index.css.map */

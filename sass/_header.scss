@@ -1,0 +1,96 @@
+header {
+  width: 450px;
+  height: 700px;
+  background-color: rgba(40, 90, 67, 1);
+  border-radius: 50px;
+  margin-top: -800px;
+  margin-left: 1000px;
+  .himg-1 {
+    padding-top: 20px;
+    margin-left: 40px;
+  }
+  .h-img {
+    margin-top: -210px;
+    margin-left: 95px;
+  }
+  h2 {
+    color: white;
+    margin-left: 60px;
+    padding-top: 40px;
+    font-family: "Nunito";
+  }
+  .box-1 {
+    border: 2px solid rgba(180, 224, 160, 1);
+    border-radius: 20px;
+    padding: 10px;
+    width: 20px;
+  }
+  .box-2 {
+    border: 2px solid rgba(180, 224, 160, 1);
+    border-radius: 20px;
+    padding: 10px;
+    width: 20px;
+    background-color: rgba(180, 224, 160, 1);
+  }
+  .box-3 {
+    border: 2px solid rgba(180, 224, 160, 1);
+    border-radius: 20px;
+    padding: 10px;
+    width: 20px;
+  }
+  .boxx {
+    display: flex;
+    margin-left: 200px;
+    gap: 10px;
+  }
+
+  .hed-bloc {
+    display: flex;
+    padding-top: 30px;
+    color: white;
+    gap: 30px;
+    font-size: 20px;
+    margin-left: 10px;
+    h2 {
+      color: rgba(180, 224, 160, 1);
+      margin-top: -50px;
+      font-family: "Nunito";
+    }
+    p {
+      border: 1px solid rgb(196, 224, 183);
+      background-color: rgb(196, 224, 183);
+      width: 30px;
+      margin-left: 10px;
+      height: 40px;
+      top: -50px;
+      border-radius: 7px;
+      font-size: 40px;
+      color: rgba(40, 90, 67, 1);
+    }
+    h4 {
+      margin-left: 20px;
+      font-size: 20px;
+    }
+    .php {
+      margin-left: 20px;
+      display: flex;
+    }
+  }
+
+  .hed-bloc-2 {
+    font-family: "Nunito";
+    h3 {
+      color: white;
+      margin-left: 70px;
+    }
+    button{
+        padding: 15px;
+        width: 120px;
+        border-radius: 10px;
+        border: 2px solid rgba(180, 224, 160, 1);
+        background-color: rgb(49, 101, 76);
+        margin-left: 30px;
+        margin-top: 20px;
+    }
+  }
+}
